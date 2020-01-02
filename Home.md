@@ -1,4 +1,4 @@
-#Welcome to the LEO Vest Project wiki!
+# Welcome to the LEO Vest Project wiki!
 
-##Contents
+## Contents
 
