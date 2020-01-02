@@ -1,0 +1,10 @@
+# Short Term (high priority)
+   * Upload UFoV and main program code to GitHub
+   * Get IDs set up
+   * Look through and order parts for start of semester
+   * Test Cygwin/Linux shell methods
+   * Migrate UFoV to Windows
+   * Change fonts/colors/timing of UFoV graphics
+
+# Long Term (low priority)
+   * Begin rebuild of LEO Vest
