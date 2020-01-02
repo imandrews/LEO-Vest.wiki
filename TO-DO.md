@@ -1,5 +1,5 @@
 # Short Term (high priority)
-   * Upload UFoV and main program code to GitHub
+   * Upload UFoV, main program code, and old published works to GitHub
    * Migrate old files from Dropbox to GitHub
    * Get IDs set up
    * Look through and order parts for start of semester
