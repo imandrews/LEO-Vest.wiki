@@ -1,5 +1,6 @@
 # Short Term (high priority)
    * Upload UFoV and main program code to GitHub
+   * Migrate old files from Dropbox to GitHub
    * Get IDs set up
    * Look through and order parts for start of semester
    * Test Cygwin/Linux shell methods
