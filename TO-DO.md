@@ -5,7 +5,6 @@
    * Migrate UFoV to Windows
    * Change fonts/colors/timing of UFoV graphics
    * Fix motor only working as digital on UFoV ~
-   * Fix photon sets
 
 # Long Term (low priority)
    * Begin rebuild of LEO Vest
