@@ -1,3 +1,10 @@
+# Compute sticks
+[Intel Models](https://en.wikipedia.org/wiki/Intel_Compute_Stick)
+
+[Popular List](https://www.thewindowsclub.com/best-compute-stick-pcs)
+
+[Raspberry Pi](https://en.wikipedia.org/wiki/Raspberry_Pi)
+
 # C++ Networking Help
 [Beej's Guide](https://beej.us/guide/bgnet/html/)
 
