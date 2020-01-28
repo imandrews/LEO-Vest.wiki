@@ -1,10 +1,8 @@
-# Short Term (high priority)
-   * Upload UFoV, main program code, and old published works to GitHub
-   * Look through and order parts for start of semester
-   * Test Cygwin/Linux shell methods
-   * Migrate UFoV to Windows
+# UFoV
    * Change fonts/colors/timing of UFoV graphics
-   * Fix motor only working as digital on UFoV (solution found, need to implement)
+   * Fix motor only working as digital on UFoV (solution found, need to implement in main and then flash to photons)
 
-# Long Term (low priority)
-   * Begin rebuild of LEO Vest
+# IRSAW
+   *Compile IRSAW in VS2015
+   *flash photon set 8 to run with IRSAW off of the black surface tablet
+   *operate old version of IRSAW off of a compute stick
